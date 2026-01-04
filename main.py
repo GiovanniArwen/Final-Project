@@ -1,5 +1,5 @@
-from game import GameManager
 from render import Renderer
+from game import GameManager
 
 
 def main():
